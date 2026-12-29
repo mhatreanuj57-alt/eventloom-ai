@@ -1,0 +1,8 @@
+{
+  "topic": "Account state",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Sign out of the test profile",
+  "expect": "Private plans disappear from the guest view",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
