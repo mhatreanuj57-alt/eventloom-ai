@@ -1,0 +1,8 @@
+{
+  "topic": "Planning",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Generate a sample schedule for a two-hour event",
+  "expect": "The timetable fits the requested window",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
