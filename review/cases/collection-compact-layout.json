@@ -1,0 +1,8 @@
+{
+  "topic": "Collection",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Open the second of two sample plans",
+  "expect": "The selected plan details are displayed",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
