@@ -1,0 +1,8 @@
+{
+  "topic": "Theme",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Switch from light to dark appearance",
+  "expect": "Event text stays readable",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
