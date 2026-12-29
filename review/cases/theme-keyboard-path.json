@@ -1,0 +1,8 @@
+{
+  "topic": "Theme",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Switch from light to dark appearance",
+  "expect": "Event text stays readable",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
