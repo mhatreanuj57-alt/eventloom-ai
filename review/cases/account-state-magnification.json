@@ -1,0 +1,8 @@
+{
+  "topic": "Account state",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Sign out of the test profile",
+  "expect": "Private plans disappear from the guest view",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
