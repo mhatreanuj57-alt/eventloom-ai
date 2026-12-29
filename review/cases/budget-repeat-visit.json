@@ -1,0 +1,8 @@
+{
+  "topic": "Budget",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Review three mock expenses of 100, 200 and 300",
+  "expect": "Their combined cost is 600",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
