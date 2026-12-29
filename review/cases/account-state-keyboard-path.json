@@ -1,0 +1,8 @@
+{
+  "topic": "Account state",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Sign out of the test profile",
+  "expect": "Private plans disappear from the guest view",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
