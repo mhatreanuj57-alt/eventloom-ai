@@ -1,0 +1,8 @@
+{
+  "topic": "Planning",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Generate a sample schedule for a two-hour event",
+  "expect": "The timetable fits the requested window",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
