@@ -1,0 +1,8 @@
+{
+  "topic": "Budget",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Review three mock expenses of 100, 200 and 300",
+  "expect": "Their combined cost is 600",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
