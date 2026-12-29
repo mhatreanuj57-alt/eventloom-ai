@@ -1,0 +1,8 @@
+{
+  "topic": "Empty input",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Attempt to plan an event with no details",
+  "expect": "Missing details are clear before generation",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
