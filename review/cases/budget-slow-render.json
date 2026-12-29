@@ -1,0 +1,8 @@
+{
+  "topic": "Budget",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Review three mock expenses of 100, 200 and 300",
+  "expect": "Their combined cost is 600",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
