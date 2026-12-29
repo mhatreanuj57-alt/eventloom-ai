@@ -1,0 +1,8 @@
+{
+  "topic": "Planning",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Generate a sample schedule for a two-hour event",
+  "expect": "The timetable fits the requested window",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
