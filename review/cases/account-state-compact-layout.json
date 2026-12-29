@@ -1,0 +1,8 @@
+{
+  "topic": "Account state",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Sign out of the test profile",
+  "expect": "Private plans disappear from the guest view",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
