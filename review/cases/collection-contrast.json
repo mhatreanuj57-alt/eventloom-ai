@@ -1,0 +1,8 @@
+{
+  "topic": "Collection",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Open the second of two sample plans",
+  "expect": "The selected plan details are displayed",
+  "variant": "Contrast",
+  "verify": "Inspect the result in grayscale. Make sure status is identifiable without relying on color alone."
+}
