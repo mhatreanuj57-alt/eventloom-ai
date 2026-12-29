@@ -1,0 +1,8 @@
+{
+  "topic": "Guest draft",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Create a sample birthday plan as a guest",
+  "expect": "The draft is identifiable as local work",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
