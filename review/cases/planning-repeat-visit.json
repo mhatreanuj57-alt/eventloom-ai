@@ -1,0 +1,8 @@
+{
+  "topic": "Planning",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Generate a sample schedule for a two-hour event",
+  "expect": "The timetable fits the requested window",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
