@@ -1,0 +1,8 @@
+{
+  "topic": "Empty input",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Attempt to plan an event with no details",
+  "expect": "Missing details are clear before generation",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
