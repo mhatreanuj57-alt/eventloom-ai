@@ -1,0 +1,8 @@
+{
+  "topic": "Theme",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Switch from light to dark appearance",
+  "expect": "Event text stays readable",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
