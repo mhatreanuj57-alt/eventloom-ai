@@ -1,0 +1,8 @@
+{
+  "topic": "Theme",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Switch from light to dark appearance",
+  "expect": "Event text stays readable",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
