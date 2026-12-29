@@ -1,0 +1,8 @@
+{
+  "topic": "Guest draft",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Create a sample birthday plan as a guest",
+  "expect": "The draft is identifiable as local work",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
