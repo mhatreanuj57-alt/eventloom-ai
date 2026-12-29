@@ -1,0 +1,8 @@
+{
+  "topic": "Account state",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Sign out of the test profile",
+  "expect": "Private plans disappear from the guest view",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
