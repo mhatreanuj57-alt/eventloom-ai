@@ -1,0 +1,8 @@
+{
+  "topic": "Collection",
+  "setup": "Offline event planner fixture using mock AI and unsent drafts",
+  "exercise": "Open the second of two sample plans",
+  "expect": "The selected plan details are displayed",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
