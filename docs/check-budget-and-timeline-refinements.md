@@ -5,3 +5,9 @@
 Use a budget of 1001 units split across multiple categories.
 
 Add displayed allocations and inspect any remainder introduced by rounding.
+
+## Verify over-budget feedback
+
+Set actual expenses one unit above the planned amount, then correct the expense.
+
+Check both the overage indicator and remaining balance update in both directions.
