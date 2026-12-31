@@ -23,3 +23,9 @@ Sort the returned intervals by start time. Each activity should begin at or afte
 Exclude one ingredient in a sample plan, then request a cheaper menu.
 
 Inspect all revised menu suggestions for the excluded ingredient, including optional extras.
+
+## Cancel regeneration safely
+
+Mark a preparation task complete and enter a sample expense. Start regeneration and cancel at confirmation.
+
+Verify the checked task and recorded expense remain intact.
