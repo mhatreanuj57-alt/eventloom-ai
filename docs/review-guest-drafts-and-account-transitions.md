@@ -11,3 +11,9 @@ The draft should survive locally without appearing in the second profile.
 Open a sample and compare its label to a new guest event.
 
 A first-time visitor should be able to identify which content is illustrative before editing.
+
+## Check sign-in boundaries
+
+Create a local draft and sign in with a disposable account.
+
+Verify the draft is not automatically copied into the account event collection.
