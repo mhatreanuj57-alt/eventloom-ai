@@ -17,3 +17,9 @@ Check both the overage indicator and remaining balance update in both directions
 Request a short event with several consecutive activities.
 
 Sort the returned intervals by start time. Each activity should begin at or after the preceding end.
+
+## Check exclusions after refinement
+
+Exclude one ingredient in a sample plan, then request a cheaper menu.
+
+Inspect all revised menu suggestions for the excluded ingredient, including optional extras.
