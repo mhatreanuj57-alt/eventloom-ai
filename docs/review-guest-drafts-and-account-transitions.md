@@ -23,3 +23,9 @@ Verify the draft is not automatically copied into the account event collection.
 Save an event in a test account and open the same account on another device.
 
 Compare title and dates after refresh. Use the guest view separately to avoid confusing local storage with sync.
+
+## Check sign-out privacy
+
+Sign out from a private test event and revisit the dashboard.
+
+Verify account-only details disappear and guest samples remain clearly labeled.
