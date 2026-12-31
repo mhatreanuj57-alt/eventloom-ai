@@ -17,3 +17,9 @@ A first-time visitor should be able to identify which content is illustrative be
 Create a local draft and sign in with a disposable account.
 
 Verify the draft is not automatically copied into the account event collection.
+
+## Check account synchronization
+
+Save an event in a test account and open the same account on another device.
+
+Compare title and dates after refresh. Use the guest view separately to avoid confusing local storage with sync.
